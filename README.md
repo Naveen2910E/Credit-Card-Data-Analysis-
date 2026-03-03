@@ -7,9 +7,9 @@ This project focuses on analyzing credit card customer data to uncover meaningfu
 
 The goal of this project is to demonstrate practical data analysis skills including:
 
-Data cleaning
+# Data cleaning
 
-Exploratory Data Analysis (EDA)
+# Exploratory Data Analysis (EDA)
 
 Feature understanding
 
@@ -69,7 +69,7 @@ Acquisition_Cost
 
 Customer_Segment
 
- Tools & Technologies Used
+ # Tools & Technologies Used
 
 Python
 
@@ -81,14 +81,14 @@ Matplotlib / Seaborn – Data visualization
 
 Jupyter Notebook – Development environment
 
- Project Workflow
-1️ Data Loading
+ # Project Workflow
+# 1️ Data Loading
 
 Imported dataset using Pandas
 
 Checked structure using .head(), .info(), .describe()
 
-2️ Data Cleaning
+# 2️ Data Cleaning
 
 Handled missing values
 
@@ -98,7 +98,7 @@ Corrected data types
 
 Treated outliers using IQR method
 
-3️ Exploratory Data Analysis (EDA)
+# 3️ Exploratory Data Analysis (EDA)
 
 Distribution analysis
 
@@ -108,7 +108,7 @@ Segment-wise performance comparison
 
 Profitability trends
 
-4️ Key Calculations
+# 4️ Key Calculations
 
 Total Revenue
 
@@ -120,7 +120,7 @@ Cost per Customer
 
 Customer Segmentation performance
 
-5️ Visualization
+# 5️ Visualization
 
 Bar Charts
 
