@@ -1,155 +1,71 @@
 # Credit-Card-Data-Analysis-
 
- Credit Card Data Analysis Project
- Project Overview
+Credit Card Data Analysis
+A comprehensive exploratory data analysis (EDA) project on credit card customer behavior, spending patterns, repayment trends, and bank profitability — built using Python and key data science libraries.
 
-This project focuses on analyzing credit card customer data to uncover meaningful business insights. The analysis explores customer behavior, spending patterns, profitability, and risk indicators using Python-based data analysis techniques.
+📌 Project Overview
+This project analyzes credit card data across three datasets — Customer Acquisition, Spend, and Repayment — to uncover actionable insights about customer demographics, spending behavior, product performance, and bank revenue. The analysis follows a structured data pipeline: ingestion → cleaning → transformation → analysis → visualization.
 
-The goal of this project is to demonstrate practical data analysis skills including:
+🗂️ Datasets Used
+DatasetDescriptionCustomer Acquisition.csvCustomer demographics, credit limits, and product typesspend.csvMonthly transaction-level spend data by category and cityRepayment.csvMonthly repayment amounts per customer
 
-# Data cleaning
+🛠️ Tech Stack
 
-# Exploratory Data Analysis (EDA)
+Language: Python 3.x
+Libraries: pandas, numpy, matplotlib, seaborn
+Environment: Jupyter Notebook
 
-Feature understanding
 
-Business insight generation
+🔍 Analysis Performed
+🧹 Data Cleaning & Preprocessing
 
-Visualization
+Detected and handled null values across all three datasets
+Replaced invalid age values (age < 18) with the mean age
+Capped spend amounts exceeding the per-transaction limit at 50% of the customer's limit
+Capped repayment amounts exceeding the credit limit at the limit value
+Dropped irrelevant/unnamed columns from the Repayment dataset
 
-Statistical analysis
+📊 Exploratory Data Analysis (EDA)
 
-This project is part of my Data Analytics portfolio.
+Distinct customer count and distinct spend categories
+Average monthly spend and average monthly repayment by customers
+Monthly bank profit calculation using a 2.9% interest rate on positive net repayments
+Top 5 product types by transaction frequency
+City-wise maximum spend identification
+Age group segmentation (Teen / Young Adult / Adult / Middle Age / Senior) and spend analysis
+Top 10 customers by total repayment amount
 
- Business Objective
+📈 Visualizations
 
-The primary objectives of this analysis are:
+City-wise yearly spend breakdown by product (grouped bar chart)
+Monthly city-wise total spend comparison
+Yearly spend trend on Air Tickets
+Monthly spend per product (seasonality analysis)
 
-Understand customer spending behavior
+🔄 Dynamic Repayment Reporting
 
-Identify high-value and low-value customers
+Parameterized output() function to generate pivot tables for repayment data filtered by:
 
-Analyze profit contribution per customer
+Frequency: Monthly / Yearly
+Product: Gold / Platinum / Silver
 
-Detect potential risk or loss patterns
 
-Generate actionable insights for decision-making
 
- Dataset Description
 
-The dataset contains credit card customer information including:
+💡 Key Business Insights
 
-Customer demographics
+Identifies which cities drive the highest card spend, enabling targeted regional campaigns
+Highlights high-value customers for loyalty and retention programs
+Reveals seasonal spending patterns per product category to optimize promotional timing
+Quantifies monthly bank profit to assess interest revenue by period
+Pinpoints top spending age groups to inform product design and marketing segmentation
 
-Credit limit
 
-Transaction amount
-
-Total transactions
-
-Profit per customer
-
-Acquisition cost
-
-Risk indicators
-
-Example Columns:
-
-Customer_ID
-
-Credit_Limit
-
-Total_Transactions
-
-Total_Spend
-
-Profit_Per_Customer
-
-Acquisition_Cost
-
-Customer_Segment
-
- # Tools & Technologies Used
-
-Python
-
-Pandas – Data manipulation
-
-NumPy – Numerical operations
-
-Matplotlib / Seaborn – Data visualization
-
-Jupyter Notebook – Development environment
-
- # Project Workflow
-# 1️ Data Loading
-
-Imported dataset using Pandas
-
-Checked structure using .head(), .info(), .describe()
-
-# 2️ Data Cleaning
-
-Handled missing values
-
-Checked duplicate records
-
-Corrected data types
-
-Treated outliers using IQR method
-
-# 3️ Exploratory Data Analysis (EDA)
-
-Distribution analysis
-
-Correlation analysis
-
-Segment-wise performance comparison
-
-Profitability trends
-
-# 4️ Key Calculations
-
-Total Revenue
-
-Total Profit
-
-Profit per Customer
-
-Cost per Customer
-
-Customer Segmentation performance
-
-# 5️ Visualization
-
-Bar Charts
-
-Histograms
-
-Boxplots
-
-Correlation Heatmap
-
-Segment comparison graphs
-
- Key Insights
-
-Identified high-profit customer segments
-
-Found correlation between credit limit and spending
-
-Detected segments with high acquisition cost but low profit
-
-Observed patterns in transaction frequency vs profitability
-
-Highlighted potential loss-making customers
-
- Sample Business Recommendations
-
-Focus marketing efforts on high-profit segments
-
-Reduce acquisition spending on low-return segments
-
-Offer personalized incentives to moderate spenders
-
-Review credit limits for underutilized accounts
+📁 Project Structure
+Credit-Card-Data-Analysis/
+│
+├── Credit_Card_Data_Analysis.ipynb   # Main analysis notebook
+├── Customer Acquisition.csv          # Customer data
+├── spend.csv                         # Spend transaction data
+├── Repayment.csv                     # Repayment data
+└── README.md                         # Project documentation
