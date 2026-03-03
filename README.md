@@ -61,12 +61,17 @@ Pinpoints top spending age groups to inform product design and marketing segment
 
  # Credit-Card-Data-Analysis/
 │
-│── Credit_Card_Data_Analysis.ipynb # Main analysis notebook
+│── Credit_Card_Data_Analysis.ipynb 
+# Main analysis notebook
 
-│── Customer Acquisition.csv # Customer data
+│── Customer Acquisition.csv
+# Customer data
 │
-│── spend.csv #  Spend transaction data
+│── spend.csv 
+#  Spend transaction data
 │
-│── Repayment.csv #  Repayment data
+│── Repayment.csv 
+#  Repayment data
 │
-└── README.md #  Project documentation
+└── README.md 
+#  Project documentation
