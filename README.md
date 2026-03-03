@@ -11,7 +11,7 @@ DatasetDescriptionCustomer Acquisition.csvCustomer demographics, credit limits, 
 
 🛠️ Tech Stack
 
-Language: Python 3.x
+Language: Python
 Libraries: pandas, numpy, matplotlib, seaborn
 Environment: Jupyter Notebook
 
@@ -42,7 +42,7 @@ Monthly city-wise total spend comparison
 Yearly spend trend on Air Tickets
 Monthly spend per product (seasonality analysis)
 
-🔄 Dynamic Repayment Reporting
+# Dynamic Repayment Reporting
 
 Parameterized output() function to generate pivot tables for repayment data filtered by:
 
@@ -50,22 +50,23 @@ Frequency: Monthly / Yearly
 Product: Gold / Platinum / Silver
 
 
-
-
-💡 Key Business Insights
+# Key Business Insights
 
 Identifies which cities drive the highest card spend, enabling targeted regional campaigns
 Highlights high-value customers for loyalty and retention programs
 Reveals seasonal spending patterns per product category to optimize promotional timing
 Quantifies monthly bank profit to assess interest revenue by period
 Pinpoints top spending age groups to inform product design and marketing segmentation
+                   
 
-
-📁 Project Structure
-Credit-Card-Data-Analysis/
+ # Credit-Card-Data-Analysis/
 │
-├── Credit_Card_Data_Analysis.ipynb   # Main analysis notebook
-├── Customer Acquisition.csv          # Customer data
-├── spend.csv                         # Spend transaction data
-├── Repayment.csv                     # Repayment data
-└── README.md                         # Project documentation
+│── Credit_Card_Data_Analysis.ipynb # Main analysis notebook
+
+│── Customer Acquisition.csv # Customer data
+│
+│── spend.csv #  Spend transaction data
+│
+│── Repayment.csv #  Repayment data
+│
+└── README.md #  Project documentation
